@@ -5,11 +5,3 @@
 
 
 [👉노션 놀러가기](https://www.notion.so/9f5925bc47884bf7ad0bb258a2566c9e)
-
----
-
-### 멤버
-- [soob-forest](https://github.com/soob-forest)
-- [sejjj120](https://github.com/sejjj120)
-- [plm9606](https://github.com/plm9606)
-- [dlatns0201](https://github.com/dlatns0201)

@@ -5,6 +5,7 @@
     <li><a href="https://github.com/connect-foundation/2019-16/wiki/20191106-스크럼">20191106 스크럼</a></li>
     <li><a href="https://github.com/connect-foundation/2019-16/wiki/20191107-스크럼">20191107 스크럼</a></li>
     <li><a href="https://github.com/connect-foundation/2019-16/wiki/20191108-스크럼">20191108 스크럼</a></li>
+    <li><a href="https://github.com/connect-foundation/2019-16/wiki/20191111-스크럼">20191111 스크럼</a></li>
   </ul>
 </details>
 

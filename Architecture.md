@@ -1,3 +1,2 @@
 # 구조 설계
-
-![image](https://user-images.githubusercontent.com/42646264/68643293-56361c80-0554-11ea-8655-2d09f11fe5cc.png)
+![Untitled Diagram (1)](https://user-images.githubusercontent.com/39212304/68918097-2a16d780-07b0-11ea-8f23-59bf76fe29b8.png)

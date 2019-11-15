@@ -25,3 +25,10 @@
 [:call_me_hand: <b>Ground Rule</b>](https://github.com/connect-foundation/2019-16/wiki/Ground-Rule)
 
 [:classical_building: <b>Convention</b>](https://github.com/connect-foundation/2019-16/wiki/Convention)
+
+ <details>
+  <summary> <b>회고</b></summary>
+  <ul>
+    <li></li>
+  </ul>
+</details>

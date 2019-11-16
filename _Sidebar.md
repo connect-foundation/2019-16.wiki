@@ -25,8 +25,8 @@
 <details>
   <summary> :call_me_hand: <b>Ground Rule</b> </summary>
   <ul>
-    <li> <a href="https://github.com/connect-foundation/2019-16/wiki/Coding-Convention">
-           :classical_building: <b> 코딩 컨벤션 </b>
+    <li> <a href="https://github.com/connect-foundation/2019-16/wiki/Commit-Convention">
+           :classical_building: <b> Commit Convention </b>
          </a>
     </li>
   </ul>

@@ -52,7 +52,7 @@
   <summary> :call_me_hand: <b>Ground Rule</b> </summary>
   <ul>
     <li> <a href="https://github.com/connect-foundation/2019-16/wiki/Ground-Rule"> 코딩 컨벤션 </a> </li>
-  <ul>
+  </ul>
 </details>
 
 [:classical_building: <b>Convention</b>](https://github.com/connect-foundation/2019-16/wiki/Convention)

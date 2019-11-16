@@ -40,6 +40,17 @@
   </ul>
 </details>
 
+<details>
+  <summary>🙄 <b> 고민 내용 </b></summary>
+  <ul>
+    <li> FE의 작업은 어떻게 협업할 것인가? </li>
+    <li> MSA에서 Distributor의 역할은 무엇인가? </li>
+    <li> 각 서비스당 서버를 프로세스로 둘까? 컴퓨팅 자원으로 둘까? </li>
+    <li> DB 서버 인프라는 어떻게 구축할 것인가? </li>
+    <li> API GateWay의 Resolver 로직에서 socket을 통한 요청과 응답사이의 Sync를 어떻게 맞출까? </li>
+  </ul>
+</details>
+
 
  <details>
   <summary> <b>회고</b></summary>

@@ -29,6 +29,10 @@
            :classical_building: <b> Commit Convention </b>
          </a>
     </li>
+    <li> <a href="https://github.com/connect-foundation/2019-16/wiki/Github-Rule">
+           <b> Github Rule </b>
+         </a>
+    </li>
   </ul>
 </details>
 

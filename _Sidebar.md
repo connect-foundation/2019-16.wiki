@@ -30,7 +30,11 @@
          </a>
     </li>
     <li> <a href="https://github.com/connect-foundation/2019-16/wiki/Github-Rule">
-           <b> Github Rule </b>
+           ⛹️‍♀️<b> Github Rule </b>
+         </a>
+    </li>
+        <li> <a href="https://github.com/connect-foundation/2019-16/wiki/Co-Work-Rule">
+           🌝<b> Co-Work Rule </b>
          </a>
     </li>
   </ul>

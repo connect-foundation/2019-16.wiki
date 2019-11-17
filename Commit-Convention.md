@@ -1,4 +1,5 @@
 > git hook을 사용해 코드를 커밋하기 전 commitlint로 커밋 컨벤션을 검사합니다.
+
 > 커밋 컨벤션은 [commitlint](https://commitlint.js.org/#/reference-rules)의 룰을 따릅니다.
 
 # 🎗Git Convention🎗

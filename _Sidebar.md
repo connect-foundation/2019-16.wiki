@@ -21,6 +21,7 @@
   <summary>:mag: <b>기술 공유</b></summary>
   <ul>
     <li><a href="https://github.com/connect-foundation/2019-16/wiki/week2-기술공유">week2 기술공유</a></li>
+    <li><a href="https://github.com/connect-foundation/2019-16/wiki/브랜치-전략">week3 기술공유</a></li>
   </ul>
 </details>
 

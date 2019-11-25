@@ -14,20 +14,20 @@
 - refactor : 코드 리펙토링
 - test : 테스트 코드, 리펙토링 테스트 코드 추가
 - chore : 빌드 업무 수정, 패키지 매니저 수정, 그외 자잘한 수정사항들
-- breaking change : api의 변경, 큰 변화
 
 ### scope
 
-commit이 생긴 장소. `front`/`server`로 나눈다.
+commit이 생긴 장소. scope를 보았을 때 어디서 작업한 내용인 지 한번에 볼 수 있도록 작성합니다. (너무 길어지지 않도록 합니다.)
+> 예) fix(client/reservation_page)
 
 ### subject
 
-내가 무엇을 끝냈는지에 대해 명령조로 작성
+내가 무엇을 끝냈는지에 대해 명령조로 작성합니다.
 
 ### body
 
-subject의 내용 + commit 내용에 대한 이유
-이전의 내용과의 대조 등을 자세히 작성
+subject의 내용 + commit 내용에 대한 이유.
+이전의 내용과의 대조 등을 자세히 작성합니다.
 
 ### footer
 

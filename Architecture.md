@@ -18,7 +18,7 @@
 | Container Name | partners | study_groups | logs | reservations | study_rooms | payments |
 | -------------- | :------: | :------: | :------: | :------: | :------: | :------: |
 |  image  | `mongoDB` | `mongoDB` | `mongoDB` | `mongoDB` | `mongoDB` | `mongoDB` | `mongoDB` | 
-|  port  |  `8101->27017`  | `8102->27017` | `8103->27017` | `8104->27017` | `8105->27017` | `8106->27017`
+|  port  |  `8101 -> 27017`  | `8102 -> 27017` | `8103 -> 27017` | `8104 -> 27017` | `8105 -> 27017` | `8106 -> 27017`
 
 
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/39212304/68918097-2a16d780-07b0-11ea-8f23-59bf76fe29b8.png)

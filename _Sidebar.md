@@ -67,3 +67,5 @@
 
 
 [:hammer_and_wrench: <b>Architecture</b>](https://github.com/connect-foundation/2019-16/wiki/Architecture)
+
+[:package: <b>Database Schema</b>](https://github.com/connect-foundation/2019-16/wiki/Database-Schema)

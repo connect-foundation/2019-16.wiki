@@ -15,7 +15,7 @@
 
 
 ### Running on Docker
-| Container Name | partners | study-groups | logs | reservations | study-rooms | payments |
+| Container Name | partners | study_groups | logs | reservations | study_rooms | payments |
 | -------------- | :------: | :------: | :------: | :------: | :------: | :------: |
 |  image  | `mongoDB` | `mongoDB` | `mongoDB` | `mongoDB` | `mongoDB` | `mongoDB` | `mongoDB` | 
 |  port  |  `8101->27017`  | `8102->27017` | `8103->27017` | `8104->27017` | `8105->27017` | `8106->27017`

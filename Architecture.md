@@ -15,6 +15,8 @@
 
 
 ### Running on Docker
+> 컨테이너 이름은 `lower_snake_case`를 따릅니다.
+
 | Container Name | partners | study_groups | logs | reservations | study_rooms | payments |
 | -------------- | :------: | :------: | :------: | :------: | :------: | :------: |
 |  image  | `mongoDB` | `mongoDB` | `mongoDB` | `mongoDB` | `mongoDB` | `mongoDB` | `mongoDB` | 

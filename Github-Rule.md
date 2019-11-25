@@ -1,6 +1,6 @@
 # 깃허브 사용 규칙
 
-## Branch Create/Merge rule
+## 1. Branch Create/Merge rule
 ### 브랜치 종류
 > :warning: PUSH는 `feature/*` 브랜치로만 할 수 있습니다.
 > 브랜치 이름은 `lower_snake_case`를 사용합니다. 예) `service/api_gateway`
@@ -40,16 +40,16 @@
 - 마이너 버전은 각자 `feature`브랜치에서의 작업을 `develop/integration` 브랜치까지 병합 했을 때, 만족할 만한 결과가 나온다면 1 증가 시킵니다.
 - 메이저 버전은 팀 중간 점검 요일인 수요일에, 완료하기로 한 프로젝트를 만족시키면 1 증가 시킵니다. 데모데이인 금요일에 `Code Freeze` 후 버그를 해결하고 나면 1 증가 시킵니다.
 
-## Commit Rule
+## 2. Commit Rule
 - 함수단위로 커밋합니다.
 - 만약, 2개 이상일 경우 본문 필수!
 
-## Push Rule
+## 3. Push Rule
 - 작성한 Test를 통과하지 못하면 Rollback
 - Test의 Coverage는 70%.
 - Issue를 close하는 작업일에만 push합니다. (c1 -> c2 -> c3(close #56) -> push)
 - 그 외에 팀원이 작업한 코드가 필요해 요청 시 Push할 수 있습니다.
 
-## Test Rule
+## 4. Test Rule
 - 함수 단위로 테스트 코드 작성.
 - 테스트 라이브러리는 기본적으로 `Jest` 사용합니다.

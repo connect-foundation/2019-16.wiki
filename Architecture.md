@@ -23,6 +23,6 @@
 |  port  |  `8101 -> 27017`  | `8102 -> 27017` | `8103 -> 27017` | `8104 -> 27017` | `8105 -> 27017` | `8106 -> 27017`
 
 
-![Untitled Diagram (1)](https://user-images.githubusercontent.com/39212304/68918097-2a16d780-07b0-11ea-8f23-59bf76fe29b8.png)
+![Untitled Diagram (1) (1)](https://user-images.githubusercontent.com/39212304/69845848-67518e00-12b5-11ea-9f92-1c110c707285.png)
 
-> 이미지 수정 필요
+

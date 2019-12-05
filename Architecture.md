@@ -9,9 +9,9 @@
 | --- | :---: | :---------: | :--------------: | 
 | port |  `80` |    `8000(http)`<br />`8001(tcp)` |`8100` |
 
-|      | Search App | Study Group App | Log App | Reservation App | Study Room App | Payment App |
-| :--: | :--------: | :-------------: | :-----: | :------------: | :----: | :----: |
-| port |  `8002`|  `8003`   |  `8004` | `8005` | `8006` | `8007` |
+|      | Search App | Study Group App | Log App | Reservation App | Study Room App | Payment App | User App |
+| :--: | :--------: | :-------------: | :-----: | :------------: | :----: | :----: | :---: |
+| port |  `8002`|  `8003`   |  `8004` | `8005` | `8006` | `8007` | `8008` |
 
 
 ### Running on Docker

@@ -23,6 +23,8 @@
     <li><a href="https://github.com/connect-foundation/2019-16/wiki/20191203-스크럼">20191203 스크럼</a></li>
     <li><a href="https://github.com/connect-foundation/2019-16/wiki/20191204-스크럼">20191204 스크럼</a></li>
     <li><a href="https://github.com/connect-foundation/2019-16/wiki/20191205-스크럼">20191205 스크럼</a></li>
+    <li><a href="https://github.com/connect-foundation/2019-16/wiki/20191209-스크럼">20191209 스크럼</a></li>
+    <li><a href="https://github.com/connect-foundation/2019-16/wiki/20191210-스크럼">20191210 스크럼</a></li>
   </ul>
 </details>
 

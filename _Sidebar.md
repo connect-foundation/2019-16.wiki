@@ -25,6 +25,12 @@
     <li><a href="https://github.com/connect-foundation/2019-16/wiki/20191205-스크럼">20191205 스크럼</a></li>
     <li><a href="https://github.com/connect-foundation/2019-16/wiki/20191209-스크럼">20191209 스크럼</a></li>
     <li><a href="https://github.com/connect-foundation/2019-16/wiki/20191210-스크럼">20191210 스크럼</a></li>
+</li>
+    <li><a href="https://github.com/connect-foundation/2019-16/wiki/20191217-스크럼">20191217 스크럼</a></li>
+</li>
+    <li><a href="https://github.com/connect-foundation/2019-16/wiki/20191218-스크럼">20191218 스크럼</a></li>
+</li>
+    <li><a href="https://github.com/connect-foundation/2019-16/wiki/20191219-스크럼">20191219 스크럼</a></li>
   </ul>
 </details>
 
@@ -78,3 +84,5 @@
 [:hammer_and_wrench: <b>Architecture</b>](https://github.com/connect-foundation/2019-16/wiki/Architecture)
 
 [:package: <b>Database</b>](https://github.com/connect-foundation/2019-16/wiki/Database)
+
+[🌈 : <b>브랜치 전략</b>](https://github.com/connect-foundation/2019-16/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)

@@ -1,5 +1,7 @@
 # 구조 설계
 
+![서비스구성도2](https://user-images.githubusercontent.com/39212304/71319744-a1ddcd80-24e5-11ea-8305-981c3fb6f070.png)
+
 마이크로서비스 아키텍처입니다.
 브라우저에 보여지는 정적 파일은 `nginx`가 바로 응답하며, API 요청은 8000번 포트로 포워딩 시킵니다.
 
@@ -21,5 +23,3 @@
 | -------------- | :------: | :------: | :------: | :------: | :------: |
 |  image  | `mongoDB` | `mongoDB` |  `mongoDB` | `mongoDB` | `mongoDB` | `mongoDB` | 
 |  port  |  `8101 -> 27017`  | `8102 -> 27017`  | `8104 -> 27017` | `8105 -> 27017` | `8106 -> 27017`
-
-![서비스구성도2](https://user-images.githubusercontent.com/39212304/71319744-a1ddcd80-24e5-11ea-8305-981c3fb6f070.png)

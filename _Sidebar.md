@@ -68,6 +68,8 @@
     <li><a href="https://github.com/connect-foundation/2019-16/wiki/각-서비스당-서버를-프로세스로-둘까%3F-컴퓨팅-자원으로-둘까%3F"> 각 서비스당 서버를 프로세스로 둘까? 컴퓨팅 자원으로 둘까?</a></li>
     <li><a href="https://github.com/connect-foundation/2019-16/wiki/DB-서버-인프라는-어떻게-구축할-것인가%3F"> DB 서버 인프라는 어떻게 구축할 것인가?</a></li>
     <li><a href="https://github.com/connect-foundation/2019-16/wiki/API-GateWay의-Resolver-로직에서-socket을-통한-요청과-응답사이의-Sync를-어떻게-맞출까%3F"> API GateWay의 Resolver 로직에서 socket을 통한 요청과 응답사이의 Sync를 어떻게 맞출까?</a></li>
+<li><a href="https://github.com/connect-foundation/2019-16/wiki/메인페이지 캐싱전략%3F"> 메인페이지 캐싱전략 : 캐싱되어있는 정보들을 클라이언트에 전송하고, 캐싱된 정보와 디비 정보를 비교한 뒤 다르면 캐싱된 정보 업데이트한다.</a></li>
+<li><a href="https://github.com/connect-foundation/2019-16/wiki/여러 서비스들을 거쳐 응답을 해야할 경우, 어떤식으로 응답해야 할 경우 응답처리를 어떻게 할 것인가.%3F"> 여러 서비스들을 거쳐 응답을 해야할 경우, 어떤식으로 응답해야 할 경우 응답처리를 어떻게 할 것인가.</a></li>
   </ul>
 </details>
 

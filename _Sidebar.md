@@ -87,4 +87,4 @@
 
 [:package: <b>Database</b>](https://github.com/connect-foundation/2019-16/wiki/Database)
 
-[🌈 : <b>브랜치 전략</b>]()
+[🌈<b>브랜치 전략</b>](https://github.com/connect-foundation/2019-16/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%B0%B0%ED%8F%AC-%EC%A0%84%EB%9E%B5)
